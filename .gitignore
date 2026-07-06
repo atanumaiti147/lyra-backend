@@ -1,0 +1,14 @@
+# --- Environment secrets: NEVER commit these ---
+.env
+.env.*
+!.env.example
+
+# --- Dependencies ---
+node_modules/
+
+# --- Local data (if using local JSON db) ---
+data/store.json
+
+# --- Logs / OS junk ---
+*.log
+.DS_Store
